@@ -110,8 +110,9 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 0.7.2.3 (10.05.2018)
 - Inoffizielles Release 0.7.2.1c
 - Inoffizielles Release von pikachu
-- Fixes by olistudent
+- and Fixes by olistudent
 - Add license file (gpl v2)
+- Update auf Java 9 / 10
 - Fix Java 9 / 10 Bug
 - Improve the look and feel of the application (Mac only)
 - Fix checksum calculation CRYPTEDBINFILE bin file
@@ -122,6 +123,7 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 - and Fixes by olistudent
 - Eingabe zum Kennwort der Sicherungsdatei im Menü Hinzugefügt
 - Add license file (gpl v2)
+- Update auf Java 9 / 10
 - Fix Java 9 / 10 Bug
 - Improve the look and feel of the application (Mac only)
 - add Italian translation (by bovirus)
