@@ -60,7 +60,7 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 - Support für alte Firmwares (XX.03.XX) entfernt
 
 0.6
-- neues Session-ID Login von Pikatchu
+- neues Session-ID Login von Pikachu
 - I18N Support begonnen
 - automatisierter Build mit Ant (nur für Entwickler relevant)
 - Bugfixes (https://github.com/olistudent/FBEditor/commits/master)
