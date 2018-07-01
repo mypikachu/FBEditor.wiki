@@ -1,28 +1,5 @@
-`FEATURES `
-`- Importieren/Exportieren der Konfiguration`
-`- Editieren der Konfiguration`
-`- Abspeichern der Export-Datei`
-`- Automatisches korrigieren der Checksumme`
-`- Programm sollte mit allen FritzBox Versionen (>=03.62) laufen`
 
-`INSTALLATIONSANWEISUNG `
-`1. Java JRE herunterladen und installieren ([URL="http://java.sun.com/javase/downloads/index.jsp"]Link[/URL])`
-`2. FBEditor.jar doppelklicken oder mit java -jar FBEditor.jar aufrufen `
-`3. Es dauert ein paar Sekunden bis das Programm die Firmware-Version `
-`der Box verifiziert hat, dann werden auch die deaktivierten Menüpunkte aktiv.`
-`(Es wird keine Telnet-Verbindung benötigt!)`
-
-`BEKANNTE BUGS`
-`- Manchmal startet die Box nach dem Einspielen einer Konfiguration nicht neu. `
-`Dann hilft nur noch Stecker raus.`
-`- Der OEM lässt sich nicht ändern (Geht übers Webinterface auch nicht).`
-
-`WEITERES`
-`- Ich übernehme keine Haftung für kaputte Boxen!!!`
-
-MfG Oliver
-
-Änderungen:
+**Änderungen:**
 
 0.4
 - Versionserkennung ausgeschaltet
