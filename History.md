@@ -93,6 +93,12 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 0.6.9.6 (26.12.2014)
 - Inoffizielles Release Testversion von pikachu
 - Eine kleine Änderung beim Upload nur ab Firmware Version xxx.06.xx
+- Fix checksum calculation
+- Enable NoChecks switch after fixing checksum calculation
+- add Spanish translation (by chilango79)
+- Fixes filedialog cancel overwrote file
+- Move out all files from jfritz packages
+- Update Apache commons codec library to version 1.9
 - Eingabe zum Kennwort der Sicherungsdatei im Menü Hinzugefügt
 
 0.6.9.7 (19.04.2015)
