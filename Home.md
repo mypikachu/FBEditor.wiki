@@ -30,6 +30,4 @@ Dann hilft nur noch Stecker raus.
 - Der OEM lässt sich nicht ändern (Geht übers Webinterface auch nicht).
 
 WEITERES 
-- Ich übernehme keine Haftung für kaputte Boxen!!!
-
-MfG Oliver
+- Benutzung des Programms erfolgt natürlich auf eigene Gefahr...
