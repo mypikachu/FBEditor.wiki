@@ -118,7 +118,7 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 - Fix checksum calculation CRYPTEDBINFILE bin file
 
 0.6.9.7 (26.06.2018)
-- Inoffizielles Release 0.6.9.7h (0.6.9.14)
+- Inoffizielles Release 0.6.9.7h (0.6.9.15)
 - Inoffizielles Release Testversion von pikachu
 - and Fixes by olistudent
 - Eingabe zum Kennwort der Sicherungsdatei im Menü Hinzugefügt
@@ -151,3 +151,27 @@ Default auf Lua gesetzt, bei alter Firmware vor Version xxx.05.50 das Häkchen e
 Den Einstellungsdialog gibt es jetzt noch nicht, kommt aber irgendwann noch,
 stattessen werden hier vorerst noch die einzelnen Dialoge für IP/Passwort/Benutzer Angezeigt
 - Prüft auf AVM -> 2 Factor Authentication(2FA) per Tr64upnp wenn Aktiviert ab Firmware xxx.06.80
+
+0.7.2.11 (28.07.2020)
+
+- Inoffizielles Release 0.7.2.1k
+- Inoffizielles Release von pikachu
+- Pre-Release for Firmware 7.20
+- Fixed checksum for Firmware 7.20
+- Updated italian translation
+- Updated all Language Files
+- Version in main caption
+- Fixed checksum when trailing 0 is missing
+- New Dialoge for IP/Username/Password/Password for Configfile
+
+0.6.9.7 (28.07.2020)
+
+- Inoffizielles Release 0.6.9.7k (0.6.9.18)
+- Inoffizielles Release Testversion von pikachu
+- Pre-Release for Firmware 7.20
+- Fixed checksum for Firmware 7.20
+- Updated Italian Translation
+- Updated all Language Files
+- Version in main caption
+- Fixed checksum when trailing 0 is missing
+- New Dialoge for IP/Username/Password/Password for Configfile
