@@ -118,7 +118,7 @@ Funktioniert bei mir für 08.04.15 und 29.04.29, sowie mit W501V (ohne NoChecks)
 - Fix checksum calculation CRYPTEDBINFILE bin file
 
 0.6.9.7 (26.06.2018)
-- Inoffizielles Release 0.6.9.7h (0.6.9.15)
+- Inoffizielles Release 0.6.9.7h (0.6.9.14)
 - Inoffizielles Release Testversion von pikachu
 - and Fixes by olistudent
 - Eingabe zum Kennwort der Sicherungsdatei im Menü Hinzugefügt
@@ -166,7 +166,7 @@ stattessen werden hier vorerst noch die einzelnen Dialoge für IP/Passwort/Benut
 
 0.6.9.7 (28.07.2020)
 
-- Inoffizielles Release 0.6.9.7k (0.6.9.18)
+- Inoffizielles Release 0.6.9.7k (0.6.9.17)
 - Inoffizielles Release Testversion von pikachu
 - Pre-Release for Firmware 7.20
 - Fixed checksum for Firmware 7.20
